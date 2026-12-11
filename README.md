@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  AI and Data product manager with 12 years of experience. I take ideas from a blank page to a finished product that’s pleasant to use
+  AI and Data product manager with 12 years of experience. 
+  I take ideas from a blank page to a finished product that’s pleasant to use
 </p>
 
 <p align="center">
